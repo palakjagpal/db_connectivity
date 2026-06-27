@@ -1,9 +1,44 @@
-'use client';
+"use client";
 
-import React from 'react';
-import {useState} from 'react';
-import axios from 'axios';
+import React from "react";
+import Link from "next/link";
 
+const Home = () => {
+  return (
+    <div className="min-h-screen flex flex-col items-center justify-center bg-gray-100 px-4 text-center">
+      <div className="max-w-md w-full bg-white rounded-xl shadow-lg p-8 space-y-6">
+        <h1 className="text-4xl font-extrabold text-gray-900 tracking-tight">
+          Welcome to <span className="text-blue-600">Our App</span>
+        </h1>
+        <p className="text-gray-600 text-md">
+          A secure, fast, and reliable platform to manage your user profile and
+          details.
+        </p>
+
+        <hr className="border-gray-200" />
+
+        <div className="flex flex-col space-y-3">
+          <Link
+            href="/login"
+            className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-4 rounded-lg transition duration-200 shadow-md text-center"
+          >
+            Sign In
+          </Link>
+
+          <Link
+            href="/register"
+            className="w-full bg-gray-50 hover:bg-gray-100 text-gray-700 font-semibold py-3 px-4 border border-gray-300 rounded-lg transition duration-200 text-center"
+          >
+            Create an Account
+          </Link>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Home;
+/*
 export default function Home() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -138,3 +173,4 @@ export default function Home() {
     </div>
   );
 }
+*/
